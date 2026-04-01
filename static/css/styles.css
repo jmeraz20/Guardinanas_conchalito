@@ -1,0 +1,155 @@
+/* =========================
+   🎨 COLORES BASE
+========================= */
+:root {
+    --verde: #2e7d32;
+    --verde-claro: #66bb6a;
+    --azul: #0288d1;
+    --arena: #f1f8e9;
+    --gris: #f8f9fa;
+    --oscuro: #1b1b1b;
+}
+
+/* =========================
+   🧱 GENERAL
+========================= */
+body {
+    background-color: var(--gris);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   🧭 NAVBAR
+========================= */
+.navbar-custom {
+    background-color: transparent;
+    transition: 0.3s;
+}
+
+.navbar-custom a {
+    color: white !important;
+    font-weight: 500;
+}
+
+.navbar-custom.scrolled {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-custom.scrolled a {
+    color: black !important;
+}
+
+/* =========================
+   🌅 HERO
+========================= */
+.hero {
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.5);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* =========================
+   🧾 SECCIONES
+========================= */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* =========================
+   🪪 CARDS
+========================= */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* =========================
+   🟢 BOTONES
+========================= */
+.btn-success {
+    background-color: var(--verde);
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: var(--verde-claro);
+}
+
+.btn-primary {
+    background-color: var(--azul);
+    border: none;
+}
+
+/* =========================
+   🌊 SECCIÓN IMPACTO
+========================= */
+.impacto {
+    background-color: var(--oscuro);
+    color: white;
+}
+
+.impacto h3 {
+    font-size: 2.5rem;
+}
+
+/* =========================
+   🖼 GALERÍA
+========================= */
+.gallery img {
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   📞 CONTACTO
+========================= */
+.contacto {
+    background-color: var(--oscuro);
+    color: white;
+}
+
+.contacto a {
+    color: white;
+    text-decoration: none;
+}
+
+/* =========================
+   📱 RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .hero {
+        height: 60vh;
+    }
+
+    .hero-overlay {
+        padding: 20px;
+    }
+}

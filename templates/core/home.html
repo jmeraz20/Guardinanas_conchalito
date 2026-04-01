@@ -1,0 +1,313 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<!-- HERO -->
+<section class="hero" style="background-image: url('{% static 'img/Portada_manglar.jpg' %}')">
+    <div class="hero-overlay">        
+            <h1 class="display-4 fw-bold">Protegiendo el estero, cultivando vida</h1>
+
+            <div class="mt-4">
+                <a href="#ostion" class="btn btn-success btn-lg me-3">Comprar ostión</a>
+                <a href="#tours" class="btn btn-outline-light btn-lg">Reservar tour</a>
+            </div>
+    </div>
+</section>
+
+
+<!-- QUIÉNES SOMOS -->
+<section id="nosotras" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-4">¿Quiénes somos?</h2>
+
+        <p class="text-center mb-5">
+            Somos un colectivo que protege el estero y cultiva ostión sustentable en La Paz.
+        </p>
+
+        <img src="{% static 'img/equipo.jpg' %}" class="img-fluid rounded" alt="Equipo">
+
+    </div>
+</section>
+
+<!-- QUE HACEMOS -->
+<section class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">¿Qué hacemos?</h2>
+
+        <div class="row text-center">
+
+            <!-- CARD 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="{% static 'img/restauracion.png' %}" 
+                         class="card-img-top"
+                         style="height: 220px; object-fit: cover;"
+                         alt="Restauración">
+
+                    <div class="card-body">
+                        <h5 class="card-title">🌱 Restauración</h5>
+                        <p class="card-text">Recuperamos el ecosistema y protegemos el estero.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="{% static 'img/ostion.png' %}" 
+                         class="card-img-top"
+                         style="height: 220px; object-fit: cover;"
+                         alt="Cultivo">
+
+                    <div class="card-body">
+                        <h5 class="card-title">🦪 Cultivo</h5>
+                        <p class="card-text">Producción sustentable de ostión.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="{% static 'img/ecoturismo.png' %}" 
+                         class="card-img-top"
+                         style="height: 220px; object-fit: cover;"
+                         alt="Ecoturismo">
+
+                    <div class="card-body">
+                        <h5 class="card-title">🌊 Ecoturismo</h5>
+                        <p class="card-text">Experiencias únicas en el estero.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- TIENDA -->
+<section id="ostion" class="py-5 bg-light">
+    <div class="container">
+
+        <h2 class="text-center mb-5">Compra ostión</h2>
+
+        <div class="row text-center">
+
+            <!-- CHICO -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+
+                    <img src="{% static 'img/ostion_ch.png' %}" 
+                         class="card-img-top"
+                         style="height: 250px; object-fit: cover;"
+                         alt="Ostión chico">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Ostión chico</h5>
+                        <p class="card-text">Ideal para degustación</p>
+                        <p class="fw-bold">$XXX</p>
+
+                        <a href="https://wa.me/52XXXXXXXXXX?text=Hola%20quiero%20comprar%20ostión%20chico" 
+                           class="btn btn-success">
+                           Comprar
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- MEDIANO -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+
+                    <img src="{% static 'img/ostion_md.png' %}" 
+                         class="card-img-top"
+                         style="height: 250px; object-fit: cover;"
+                         alt="Ostión mediano">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Ostión mediano</h5>
+                        <p class="card-text">Perfecto para compartir</p>
+                        <p class="fw-bold">$XXX</p>
+
+                        <a href="https://wa.me/52XXXXXXXXXX?text=Hola%20quiero%20comprar%20ostión%20mediano" 
+                           class="btn btn-success">
+                           Comprar
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- GRANDE -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm border-0">
+
+                    <img src="{% static 'img/ostion_gr.png' %}" 
+                         class="card-img-top"
+                         style="height: 250px; object-fit: cover;"
+                         alt="Ostión grande">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Ostión grande</h5>
+                        <p class="card-text">Para los amantes del ostión</p>
+                        <p class="fw-bold">$XXX</p>
+
+                        <a href="https://wa.me/52XXXXXXXXXX?text=Hola%20quiero%20comprar%20ostión%20grande" 
+                           class="btn btn-success">
+                           Comprar
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- TOURS -->
+<section id="tours" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">Ecotours</h2>
+
+        <div class="row align-items-center">
+
+            <!-- IMAGEN -->
+            <div class="col-md-6 mb-4">
+                <img src="{% static 'img/tour.png' %}" 
+                     class="img-fluid rounded shadow"
+                     alt="Ecotour">
+            </div>
+
+            <!-- INFO -->
+            <div class="col-md-6">
+                <h3>Recorre el estero con nosotras 🌊</h3>
+
+                <p class="mt-3">
+                    Vive una experiencia única en el estero, conoce el cultivo de ostión
+                    y aprende sobre la restauración del ecosistema.
+                </p>
+
+                <ul class="list-unstyled mt-4">
+                    <li><strong>⏱ Duración:</strong> 2 - 3 horas</li>
+                    <li><strong>👥 Grupo:</strong> 4 - 10 personas</li>
+                    <li><strong>💲 Precio:</strong> $XXX</li>
+                </ul>
+
+                <a href="https://wa.me/52XXXXXXXXXX?text=Hola%20quiero%20reservar%20un%20tour" 
+                   class="btn btn-primary mt-3">
+                   Reservar por WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!--Impacto-->
+<section class="impacto py-5 text-center">
+    <div class="container">
+
+        <h2 class="mb-5">Nuestro impacto</h2>
+
+        <div class="row">
+
+            <!-- MÉTRICA 1 -->
+            <div class="col-md-4 mb-4">
+                <h3 class="display-5 fw-bold">🌿 X</h3>
+                <p>Hectáreas restauradas</p>
+            </div>
+
+            <!-- MÉTRICA 2 -->
+            <div class="col-md-4 mb-4">
+                <h3 class="display-5 fw-bold">🦪 X</h3>
+                <p>Ostiones cultivados</p>
+            </div>
+
+            <!-- MÉTRICA 3 -->
+            <div class="col-md-4 mb-4">
+                <h3 class="display-5 fw-bold">🌊 100%</h3>
+                <p>Compromiso con el ecosistema</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- GALERIA -->
+<!--falta agregar efectos a la galeria y fotos-->
+<section class="impacto py-5 text-center">
+    <div class="container">
+
+        <h2 class="text-center mb-5">Galería</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <img src="{% static 'img/ostion_gr.png' %}" 
+                     class="img-fluid rounded shadow"
+                     alt="Galería 1">
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <img src="{% static 'img/ostion_gr.png' %}" 
+                     class="img-fluid rounded shadow"
+                     alt="Galería 2">
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <img src="{% static 'img/ostion_gr.png' %}" 
+                     class="img-fluid rounded shadow"
+                     alt="Galería 3">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">Contacto</h2>
+
+        <div class="row text-center">
+
+            <!-- UBICACIÓN -->
+            <div class="col-md-4 mb-4">
+                <h5>📍 Ubicación</h5>
+                <p>La Paz, BCS</p>
+            </div>
+
+            <!-- WHATSAPP -->
+            <div class="col-md-4 mb-4">
+                <h5>💬 Escríbenos</h5>
+                <a href="https://wa.me/52XXXXXXXXXX?text=Hola%20quiero%20información" 
+                   class="btn btn-success">
+                   WhatsApp
+                </a>
+            </div>
+
+            <!-- REDES -->
+            <div class="col-md-4 mb-4">
+                <h5>📲 Síguenos</h5>
+                <p>
+                    <a href="#" class="text-white me-2">Instagram</a><br>
+                    <a href="#" class="text-white">Facebook</a>
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
